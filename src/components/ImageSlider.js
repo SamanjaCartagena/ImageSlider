@@ -49,10 +49,22 @@ const ImageSlider = ({ slides }) => {
         const newIndex = isLastSlide ? 0 : currentIndex + 1;
         setCurrentIndex(newIndex);
     }   
+    const dotsContainerStyles={
+        display:'flex',
+        justifyContent:'center',
+        
+    }
+    const dotStyles={
+        margin:'0 3px',
+        cursor:'pointer',
+        fontSize:'20px'
+        }
+  
     return <div style={sliderStyles} >
         <div style={leftArrowStyle} onClick={goToPrevious}>◀</div>
         <div style={rightArrowStyle} onClick={goToNext}>▶</div>
     <div style={slideStyles}></div>
+   
      </div>
       
 }
